@@ -33,7 +33,7 @@ jobs:
       - name: Build web for GitHub Pages
         run: |
           flutter build web --release \
-            --base-href="/ott_app/"
+            --base-href="/ott-streaming/"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
